@@ -1,0 +1,78 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+/* Theme colors */
+.app-wrapper {
+  min-height: 100vh;
+}
+.light {
+  background: #f4f6f8;
+  color: #1f2937;
+}
+.dark {
+  background: #111827;
+  color: #f3f4f6;
+}
+
+/* Menu */
+.navbar {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 20px;
+  background: #1e3a8a;
+  color: white;
+}
+.navbar a {
+  color: white;
+  margin-right: 12px;
+  text-decoration: none;
+}
+.navbar a.active {
+  text-decoration: underline;
+}
+
+/* Page and boxes */
+.container {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 20px;
+}
+.card {
+  border: 1px solid #9ca3af;
+  border-radius: 8px;
+  padding: 16px;
+  margin-bottom: 16px;
+}
+
+/* Forms and lists */
+input, select, button {
+  padding: 8px;
+  margin: 4px;
+}
+button {
+  cursor: pointer;
+}
+li {
+  margin-bottom: 8px;
+}
+li span {
+  margin-left: 8px;
+}
+
+/* Messages and labels */
+.income {
+  color: #16a34a;
+}
+.expense, .error {
+  color: #dc2626;
+}
+.badge {
+  border: 1px solid #9ca3af;
+  border-radius: 10px;
+  padding: 2px 8px;
+  font-size: 12px;
+}
