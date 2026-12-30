@@ -17,8 +17,12 @@ const app = express();
 const PORT = process.env.PORT || 5000;
 
 // Allow the React app (port 5173) to call this API
-app.use(cors({ origin: ['http://localhost:5173'] }));
+// Allowed front-end addresses, separated by commas
+const allowedOrigins = (process.env.CORS_ORIGINS || 'http://localhost:5173')
+  .split(',')
+  .map((origin) => origin.trim());
 
+app.use(cors({ origin: allowedOrigins }));
 // Read JSON bodies and put them in req.body
 app.use(express.json());
 
