@@ -21,6 +21,7 @@ const PORT = process.env.PORT || 5000;
 const allowedOrigins = (process.env.CORS_ORIGINS || 'http://localhost:5173')
   .split(',')
   .map((origin) => origin.trim());
+  console.log('Allowed origins:', allowedOrigins);
 
 app.use(cors({ origin: allowedOrigins }));
 // Read JSON bodies and put them in req.body
